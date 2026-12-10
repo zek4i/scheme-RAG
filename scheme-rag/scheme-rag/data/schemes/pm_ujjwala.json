@@ -1,0 +1,28 @@
+{
+  "id": "pm_ujjwala",
+  "source_url": "https://www.pmuy.gov.in/",
+  "aliases": ["Ujjwala", "PM Ujjwala Yojana", "PMUY", "ujwala", "LPG connection", "उज्ज्वला", "उज्जवला", "ఉజ్వల", "ఉజ్జ్వల"],
+  "languages": {
+    "en": {
+      "title": "PM Ujjwala Yojana (PMUY)",
+      "benefits": "Provides a deposit-free LPG connection to women from poor households, with financial assistance towards the connection so that families can move away from firewood and other polluting cooking fuels.",
+      "eligibility": "An adult woman from an eligible poor household, such as BPL families and other priority categories listed in the scheme, can apply. The household must not already have an LPG connection.",
+      "documents": "Documents needed: KYC form, Aadhaar card, ration card or BPL certificate as proof of eligibility, bank account details, and a passport-size photograph.",
+      "apply": "Submit the application and KYC form at the nearest LPG distributor, or apply online through the official PMUY portal (pmuy.gov.in)."
+    },
+    "hi": {
+      "title": "प्रधानमंत्री उज्ज्वला योजना (पीएमयूवाई)",
+      "benefits": "गरीब परिवारों की महिलाओं को बिना जमा राशि के एलपीजी कनेक्शन मिलता है। कनेक्शन के लिए वित्तीय सहायता दी जाती है ताकि परिवार लकड़ी और अन्य प्रदूषणकारी ईंधन से मुक्त हो सकें।",
+      "eligibility": "योजना में बताए गए पात्र गरीब परिवारों, जैसे बीपीएल परिवार और अन्य प्राथमिकता श्रेणियों की वयस्क महिला आवेदन कर सकती है। परिवार के पास पहले से एलपीजी कनेक्शन नहीं होना चाहिए।",
+      "documents": "आवश्यक दस्तावेज़: केवाईसी फॉर्म, आधार कार्ड, पात्रता के प्रमाण के रूप में राशन कार्ड या बीपीएल प्रमाणपत्र, बैंक खाते का विवरण और पासपोर्ट साइज़ फोटो।",
+      "apply": "आवेदन और केवाईसी फॉर्म नज़दीकी एलपीजी डिस्ट्रीब्यूटर के पास जमा करें, या आधिकारिक पीएमयूवाई पोर्टल (pmuy.gov.in) पर ऑनलाइन आवेदन करें।"
+    },
+    "te": {
+      "title": "ప్రధానమంత్రి ఉజ్వల యోజన (పీఎంయూవై)",
+      "benefits": "పేద కుటుంబాల మహిళలకు డిపాజిట్ లేకుండా ఎల్‌పీజీ కనెక్షన్ లభిస్తుంది. కుటుంబాలు వంటచెరకు, ఇతర కాలుష్య ఇంధనాల నుండి బయటపడేలా కనెక్షన్‌కు ఆర్థిక సహాయం అందిస్తారు.",
+      "eligibility": "బీపీఎల్ కుటుంబాలు, పథకంలో పేర్కొన్న ఇతర ప్రాధాన్య వర్గాల వంటి అర్హత కలిగిన పేద కుటుంబాల వయోజన మహిళ దరఖాస్తు చేసుకోవచ్చు. ఆ కుటుంబానికి ఇప్పటికే ఎల్‌పీజీ కనెక్షన్ ఉండకూడదు.",
+      "documents": "అవసరమైన పత్రాలు: కేవైసీ ఫారం, ఆధార్ కార్డు, అర్హతకు రుజువుగా రేషన్ కార్డు లేదా బీపీఎల్ ధృవీకరణ పత్రం, బ్యాంకు ఖాతా వివరాలు, పాస్‌పోర్ట్ సైజు ఫోటో.",
+      "apply": "దరఖాస్తు, కేవైసీ ఫారాన్ని దగ్గరలోని ఎల్‌పీజీ డిస్ట్రిబ్యూటర్ వద్ద సమర్పించండి, లేదా అధికారిక పీఎంయూవై పోర్టల్ (pmuy.gov.in)లో ఆన్‌లైన్‌లో దరఖాస్తు చేయండి."
+    }
+  }
+}

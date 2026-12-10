@@ -1,0 +1,28 @@
+{
+  "id": "pm_kisan",
+  "source_url": "https://pmkisan.gov.in/",
+  "aliases": ["PM-KISAN", "PM Kisan", "PMKISAN", "pm kisaan", "Kisan Samman Nidhi", "kisan samman nidhi", "पीएम किसान", "किसान सम्मान निधि", "పీఎం కిసాన్", "కిసాన్ సమ్మాన్ నిధి"],
+  "languages": {
+    "en": {
+      "title": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "benefits": "Eligible farmer families receive income support of ₹6,000 per year. The amount is paid in three equal instalments of ₹2,000 every four months, directly into the farmer's bank account through Direct Benefit Transfer.",
+      "eligibility": "Landholding farmer families are eligible as per the scheme guidelines. Certain categories are excluded, such as institutional landholders, income tax payers, holders of constitutional posts, and retired pensioners drawing a high monthly pension.",
+      "documents": "Documents needed: Aadhaar card, land ownership records, and bank account details linked to Aadhaar. A working mobile number is needed for OTP-based eKYC.",
+      "apply": "Farmers can register on the PM-KISAN portal (pmkisan.gov.in) under Farmers Corner, or through the nearest Common Service Centre (CSC) or the local revenue or agriculture officer. Complete eKYC to keep receiving instalments."
+    },
+    "hi": {
+      "title": "पीएम-किसान (प्रधानमंत्री किसान सम्मान निधि)",
+      "benefits": "पात्र किसान परिवारों को प्रति वर्ष ₹6,000 की आय सहायता मिलती है। यह राशि हर चार महीने में ₹2,000 की तीन समान किस्तों में डायरेक्ट बेनिफिट ट्रांसफर के ज़रिए सीधे किसान के बैंक खाते में आती है।",
+      "eligibility": "योजना के दिशानिर्देशों के अनुसार भूमिधारक किसान परिवार पात्र हैं। कुछ श्रेणियाँ बाहर हैं, जैसे संस्थागत भूमिधारक, आयकर दाता, संवैधानिक पदों पर बैठे लोग और अधिक मासिक पेंशन पाने वाले सेवानिवृत्त पेंशनभोगी।",
+      "documents": "आवश्यक दस्तावेज़: आधार कार्ड, भूमि स्वामित्व के रिकॉर्ड और आधार से जुड़े बैंक खाते का विवरण। ओटीपी आधारित ई-केवाईसी के लिए चालू मोबाइल नंबर चाहिए।",
+      "apply": "किसान पीएम-किसान पोर्टल (pmkisan.gov.in) पर फार्मर्स कॉर्नर में पंजीकरण कर सकते हैं, या नज़दीकी कॉमन सर्विस सेंटर (सीएससी) अथवा स्थानीय राजस्व या कृषि अधिकारी के माध्यम से आवेदन कर सकते हैं। किस्तें मिलती रहें इसके लिए ई-केवाईसी पूरा करें।"
+    },
+    "te": {
+      "title": "పీఎం-కిసాన్ (ప్రధానమంత్రి కిసాన్ సమ్మాన్ నిధి)",
+      "benefits": "అర్హులైన రైతు కుటుంబాలకు సంవత్సరానికి ₹6,000 ఆదాయ సహాయం లభిస్తుంది. ఈ మొత్తాన్ని ప్రతి నాలుగు నెలలకు ₹2,000 చొప్పున మూడు సమాన వాయిదాలలో డైరెక్ట్ బెనిఫిట్ ట్రాన్స్‌ఫర్ ద్వారా రైతు బ్యాంకు ఖాతాలో నేరుగా జమ చేస్తారు.",
+      "eligibility": "పథకం మార్గదర్శకాల ప్రకారం భూమి కలిగిన రైతు కుటుంబాలు అర్హులు. సంస్థాగత భూ యజమానులు, ఆదాయపు పన్ను చెల్లింపుదారులు, రాజ్యాంగ పదవులు నిర్వహించేవారు, అధిక నెలవారీ పింఛను పొందే విశ్రాంత ఉద్యోగులు వంటి కొన్ని వర్గాలకు ఈ పథకం వర్తించదు.",
+      "documents": "అవసరమైన పత్రాలు: ఆధార్ కార్డు, భూమి యాజమాన్య రికార్డులు, ఆధార్‌తో అనుసంధానమైన బ్యాంకు ఖాతా వివరాలు. ఓటీపీ ఆధారిత ఈ-కేవైసీ కోసం పనిచేసే మొబైల్ నంబర్ అవసరం.",
+      "apply": "రైతులు పీఎం-కిసాన్ పోర్టల్ (pmkisan.gov.in)లో ఫార్మర్స్ కార్నర్ ద్వారా నమోదు చేసుకోవచ్చు, లేదా దగ్గరలోని కామన్ సర్వీస్ సెంటర్ (సీఎస్‌సీ) లేదా స్థానిక రెవెన్యూ లేదా వ్యవసాయ అధికారి ద్వారా దరఖాస్తు చేయవచ్చు. వాయిదాలు అందుతూ ఉండటానికి ఈ-కేవైసీ పూర్తి చేయండి."
+    }
+  }
+}

@@ -1,0 +1,2 @@
+# Dense retrieval (BGE-M3) and cross-encoder reranking. Pulls in PyTorch and downloads models (~2 GB).
+sentence-transformers>=3.0

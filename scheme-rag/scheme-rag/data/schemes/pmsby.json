@@ -1,0 +1,28 @@
+{
+  "id": "pmsby",
+  "source_url": "https://jansuraksha.gov.in/",
+  "aliases": ["PMSBY", "Suraksha Bima", "suraksha bima yojana", "accident insurance", "सुरक्षा बीमा", "సురక్ష బీమా"],
+  "languages": {
+    "en": {
+      "title": "Pradhan Mantri Suraksha Bima Yojana (PMSBY)",
+      "benefits": "An accidental death and disability insurance cover. It pays ₹2 lakh on accidental death or total permanent disability and ₹1 lakh on partial permanent disability. The premium is ₹20 per year, auto-debited from the bank account.",
+      "eligibility": "Anyone aged 18 to 70 years with a savings bank account and consent for auto-debit can join. The cover runs from 1 June to 31 May and is renewed every year.",
+      "documents": "Documents needed: a savings bank account linked to Aadhaar, and a nominee name for the claim. A simple enrolment form with auto-debit consent is signed at the bank.",
+      "apply": "Enrol at your bank branch, or through net banking or mobile banking, by giving consent for the yearly auto-debit of the premium before the renewal date."
+    },
+    "hi": {
+      "title": "प्रधानमंत्री सुरक्षा बीमा योजना (पीएमएसबीवाई)",
+      "benefits": "यह दुर्घटना में मृत्यु और विकलांगता का बीमा कवर है। दुर्घटना से मृत्यु या पूर्ण स्थायी विकलांगता पर ₹2 लाख और आंशिक स्थायी विकलांगता पर ₹1 लाख मिलता है। प्रीमियम ₹20 प्रति वर्ष है, जो बैंक खाते से अपने आप कट जाता है।",
+      "eligibility": "18 से 70 वर्ष की आयु का कोई भी व्यक्ति, जिसका बचत बैंक खाता हो और जो ऑटो-डेबिट की सहमति दे, इसमें शामिल हो सकता है। कवर 1 जून से 31 मई तक चलता है और हर साल नवीनीकृत होता है।",
+      "documents": "आवश्यक दस्तावेज़: आधार से जुड़ा बचत बैंक खाता और दावे के लिए नामित व्यक्ति का नाम। बैंक में ऑटो-डेबिट की सहमति वाला एक सरल नामांकन फॉर्म भरना होता है।",
+      "apply": "अपनी बैंक शाखा में, या नेट बैंकिंग अथवा मोबाइल बैंकिंग से, नवीनीकरण की तारीख से पहले प्रीमियम के सालाना ऑटो-डेबिट की सहमति देकर नामांकन करें।"
+    },
+    "te": {
+      "title": "ప్రధానమంత్రి సురక్ష బీమా యోజన (పీఎంఎస్‌బీవై)",
+      "benefits": "ప్రమాద మరణం, వైకల్యానికి బీమా కవర్. ప్రమాదంలో మరణం లేదా పూర్తి శాశ్వత వైకల్యం సంభవిస్తే ₹2 లక్షలు, పాక్షిక శాశ్వత వైకల్యానికి ₹1 లక్ష చెల్లిస్తారు. ప్రీమియం సంవత్సరానికి ₹20, ఇది బ్యాంకు ఖాతా నుండి ఆటోమేటిక్‌గా డెబిట్ అవుతుంది.",
+      "eligibility": "పొదుపు బ్యాంకు ఖాతా ఉండి, ఆటో-డెబిట్‌కు సమ్మతి ఇచ్చే 18 నుండి 70 సంవత్సరాల వయసు గల ఎవరైనా చేరవచ్చు. కవర్ జూన్ 1 నుండి మే 31 వరకు ఉంటుంది, ప్రతి సంవత్సరం పునరుద్ధరిస్తారు.",
+      "documents": "అవసరమైన పత్రాలు: ఆధార్‌తో అనుసంధానమైన పొదుపు బ్యాంకు ఖాతా, క్లెయిమ్ కోసం నామినీ పేరు. బ్యాంకులో ఆటో-డెబిట్ సమ్మతితో కూడిన సులభమైన నమోదు ఫారంపై సంతకం చేయాలి.",
+      "apply": "మీ బ్యాంకు శాఖలో, లేదా నెట్ బ్యాంకింగ్ లేదా మొబైల్ బ్యాంకింగ్ ద్వారా, పునరుద్ధరణ తేదీకి ముందే ప్రీమియం వార్షిక ఆటో-డెబిట్‌కు సమ్మతి ఇచ్చి నమోదు చేసుకోండి."
+    }
+  }
+}

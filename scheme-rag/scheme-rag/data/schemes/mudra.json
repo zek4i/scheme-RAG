@@ -1,0 +1,28 @@
+{
+  "id": "mudra",
+  "source_url": "https://www.mudra.org.in/",
+  "aliases": ["MUDRA", "PMMY", "Mudra loan", "mudra yojana", "मुद्रा", "ముద్ర"],
+  "languages": {
+    "en": {
+      "title": "Pradhan Mantri MUDRA Yojana (PMMY)",
+      "benefits": "Collateral-free loans up to ₹10 lakh for small and micro businesses. Loans are grouped as Shishu (up to ₹50,000), Kishor (₹50,001 to ₹5 lakh) and Tarun (₹5 lakh to ₹10 lakh) depending on the stage of the business.",
+      "eligibility": "Any Indian citizen with a business plan for a non-farm income-generating activity in manufacturing, trading or services can apply. This includes small shopkeepers, vendors, artisans and food-processing units.",
+      "documents": "Documents needed: identity proof, address proof, proof of the business or a business plan, recent bank statements, passport-size photographs, and quotations for machinery if the loan is to buy equipment.",
+      "apply": "Apply at a bank, a regulated NBFC or a microfinance institution that offers MUDRA loans, or through the Udyamimitra portal."
+    },
+    "hi": {
+      "title": "प्रधानमंत्री मुद्रा योजना (पीएमएमवाई)",
+      "benefits": "छोटे और सूक्ष्म व्यवसायों के लिए ₹10 लाख तक का बिना गारंटी (कोलैटरल-मुक्त) ऋण। व्यवसाय के चरण के आधार पर ऋण शिशु (₹50,000 तक), किशोर (₹50,001 से ₹5 लाख) और तरुण (₹5 लाख से ₹10 लाख) श्रेणियों में बँटे हैं।",
+      "eligibility": "विनिर्माण, व्यापार या सेवा क्षेत्र में गैर-कृषि आय वाली गतिविधि की व्यवसाय योजना रखने वाला कोई भी भारतीय नागरिक आवेदन कर सकता है। इसमें छोटे दुकानदार, विक्रेता, कारीगर और खाद्य प्रसंस्करण इकाइयाँ शामिल हैं।",
+      "documents": "आवश्यक दस्तावेज़: पहचान प्रमाण, पते का प्रमाण, व्यवसाय का प्रमाण या व्यवसाय योजना, हाल के बैंक स्टेटमेंट, पासपोर्ट साइज़ फोटो और यदि ऋण मशीनरी खरीदने के लिए है तो मशीनरी का कोटेशन।",
+      "apply": "मुद्रा ऋण देने वाले बैंक, पंजीकृत एनबीएफसी या माइक्रोफाइनेंस संस्था में आवेदन करें, या उद्यमिमित्र पोर्टल के ज़रिए आवेदन करें।"
+    },
+    "te": {
+      "title": "ప్రధానమంత్రి ముద్ర యోజన (పీఎంఎంవై)",
+      "benefits": "చిన్న, సూక్ష్మ వ్యాపారాలకు తనఖా అవసరం లేకుండా ₹10 లక్షల వరకు రుణాలు. వ్యాపారం ఏ దశలో ఉందనే దాని ఆధారంగా రుణాలను శిశు (₹50,000 వరకు), కిశోర్ (₹50,001 నుండి ₹5 లక్షలు), తరుణ్ (₹5 లక్షల నుండి ₹10 లక్షలు) వర్గాలుగా విభజించారు.",
+      "eligibility": "తయారీ, వ్యాపారం లేదా సేవల రంగంలో వ్యవసాయేతర ఆదాయ కార్యకలాపానికి వ్యాపార ప్రణాళిక ఉన్న ఏ భారతీయ పౌరుడైనా దరఖాస్తు చేయవచ్చు. చిన్న దుకాణదారులు, వ్యాపారులు, చేతివృత్తుల వారు, ఆహార శుద్ధి యూనిట్లు ఇందులో ఉంటాయి.",
+      "documents": "అవసరమైన పత్రాలు: గుర్తింపు రుజువు, చిరునామా రుజువు, వ్యాపార రుజువు లేదా వ్యాపార ప్రణాళిక, ఇటీవలి బ్యాంకు స్టేట్‌మెంట్లు, పాస్‌పోర్ట్ సైజు ఫోటోలు, పరికరాలు కొనుగోలు చేయడానికి రుణం అయితే యంత్రాల కొటేషన్.",
+      "apply": "ముద్ర రుణాలు ఇచ్చే బ్యాంకు, నమోదైన ఎన్‌బీఎఫ్‌సీ లేదా మైక్రోఫైనాన్స్ సంస్థలో దరఖాస్తు చేయండి, లేదా ఉద్యమిమిత్ర పోర్టల్ ద్వారా దరఖాస్తు చేయండి."
+    }
+  }
+}

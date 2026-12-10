@@ -1,0 +1,207 @@
+{
+  "results": {
+    "bm25": {
+      "n": 20,
+      "metrics": {
+        "recall@1": 0.65,
+        "recall@3": 0.9,
+        "recall@5": 1.0,
+        "mrr@10": 0.7833333333333333,
+        "scheme@1": 0.95,
+        "latency_p50_ms": 0.019915499990474927,
+        "latency_p95_ms": 0.028050299994220058
+      },
+      "by_bucket": {
+        "en": {
+          "n": 6,
+          "recall@1": 1.0,
+          "recall@3": 1.0
+        },
+        "hi": {
+          "n": 4,
+          "recall@1": 0.75,
+          "recall@3": 1.0
+        },
+        "te": {
+          "n": 3,
+          "recall@1": 0.0,
+          "recall@3": 0.6666666666666666
+        },
+        "hinglish": {
+          "n": 4,
+          "recall@1": 0.5,
+          "recall@3": 0.75
+        },
+        "tenglish": {
+          "n": 3,
+          "recall@1": 0.6666666666666666,
+          "recall@3": 1.0
+        }
+      },
+      "failures": [
+        {
+          "query": "పీఎం కిసాన్ డబ్బులు ఎన్ని విడతల్లో వస్తాయి?",
+          "bucket": "te",
+          "gold": "pm_kisan / benefits",
+          "top3": [
+            "pm_kisan:te:apply",
+            "pm_kisan:te:documents",
+            "pm_kisan:te:eligibility"
+          ]
+        },
+        {
+          "query": "suraksha bima me accident ho jaye to kitna paisa milta hai",
+          "bucket": "hinglish",
+          "gold": "pmsby / benefits",
+          "top3": [
+            "pmsby:en:apply",
+            "pmsby:en:documents",
+            "pmsby:en:eligibility"
+          ]
+        }
+      ]
+    },
+    "char": {
+      "n": 20,
+      "metrics": {
+        "recall@1": 0.75,
+        "recall@3": 0.9,
+        "recall@5": 1.0,
+        "mrr@10": 0.8333333333333333,
+        "scheme@1": 1.0,
+        "latency_p50_ms": 0.11117349998812642,
+        "latency_p95_ms": 0.1724222500627093
+      },
+      "by_bucket": {
+        "en": {
+          "n": 6,
+          "recall@1": 1.0,
+          "recall@3": 1.0
+        },
+        "hi": {
+          "n": 4,
+          "recall@1": 1.0,
+          "recall@3": 1.0
+        },
+        "te": {
+          "n": 3,
+          "recall@1": 1.0,
+          "recall@3": 1.0
+        },
+        "hinglish": {
+          "n": 4,
+          "recall@1": 0.25,
+          "recall@3": 1.0
+        },
+        "tenglish": {
+          "n": 3,
+          "recall@1": 0.3333333333333333,
+          "recall@3": 0.3333333333333333
+        }
+      },
+      "failures": [
+        {
+          "query": "mudra loan ki emi papers kavali",
+          "bucket": "tenglish",
+          "gold": "mudra / documents",
+          "top3": [
+            "mudra:en:apply",
+            "mudra:en:benefits",
+            "mudra:en:eligibility"
+          ]
+        },
+        {
+          "query": "sukanya account lo eppudu varaku dabbulu veyyali",
+          "bucket": "tenglish",
+          "gold": "sukanya / benefits",
+          "top3": [
+            "sukanya:en:eligibility",
+            "sukanya:en:apply",
+            "sukanya:en:documents"
+          ]
+        }
+      ]
+    },
+    "hybrid": {
+      "n": 20,
+      "metrics": {
+        "recall@1": 0.65,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr@10": 0.8,
+        "scheme@1": 1.0,
+        "latency_p50_ms": 0.12793099995178636,
+        "latency_p95_ms": 0.1989715999627606
+      },
+      "by_bucket": {
+        "en": {
+          "n": 6,
+          "recall@1": 1.0,
+          "recall@3": 1.0
+        },
+        "hi": {
+          "n": 4,
+          "recall@1": 1.0,
+          "recall@3": 1.0
+        },
+        "te": {
+          "n": 3,
+          "recall@1": 0.0,
+          "recall@3": 1.0
+        },
+        "hinglish": {
+          "n": 4,
+          "recall@1": 0.5,
+          "recall@3": 1.0
+        },
+        "tenglish": {
+          "n": 3,
+          "recall@1": 0.3333333333333333,
+          "recall@3": 1.0
+        }
+      },
+      "failures": []
+    },
+    "hybrid+expand": {
+      "n": 20,
+      "metrics": {
+        "recall@1": 0.75,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr@10": 0.8583333333333332,
+        "scheme@1": 1.0,
+        "latency_p50_ms": 0.17796299994188303,
+        "latency_p95_ms": 0.2925181500074814
+      },
+      "by_bucket": {
+        "en": {
+          "n": 6,
+          "recall@1": 1.0,
+          "recall@3": 1.0
+        },
+        "hi": {
+          "n": 4,
+          "recall@1": 1.0,
+          "recall@3": 1.0
+        },
+        "te": {
+          "n": 3,
+          "recall@1": 0.0,
+          "recall@3": 1.0
+        },
+        "hinglish": {
+          "n": 4,
+          "recall@1": 0.75,
+          "recall@3": 1.0
+        },
+        "tenglish": {
+          "n": 3,
+          "recall@1": 0.6666666666666666,
+          "recall@3": 1.0
+        }
+      },
+      "failures": []
+    }
+  },
+  "skipped": {}
+}

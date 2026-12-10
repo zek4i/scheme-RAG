@@ -1,0 +1,28 @@
+{
+  "id": "sukanya",
+  "source_url": "https://www.indiapost.gov.in/Financial/Pages/Content/Sukanya-Samridhi-Yojana.aspx",
+  "aliases": ["Sukanya Samriddhi", "SSY", "sukanya", "सुकन्या समृद्धि", "सुकन्या", "సుకన్య సమృద్ధి", "సుకన్య"],
+  "languages": {
+    "en": {
+      "title": "Sukanya Samriddhi Yojana (SSY)",
+      "benefits": "A small savings scheme for the girl child with a government-notified interest rate that is reviewed every quarter. Deposits can be made for 15 years from account opening, and the account matures 21 years after it is opened. Deposits qualify for tax benefits under the old tax regime.",
+      "eligibility": "A parent or legal guardian can open an account for a girl child below 10 years of age. Only one account is allowed per girl child, and generally a maximum of two accounts per family, with an exception for twins or triplets.",
+      "documents": "Documents needed: the girl's birth certificate, and identity and address proof of the parent or guardian such as Aadhaar. The minimum deposit to open the account is ₹250.",
+      "apply": "Open the account at any post office or an authorised bank branch by filling the account opening form and submitting the documents with the initial deposit. The minimum yearly deposit is ₹250 and the maximum is ₹1.5 lakh per financial year."
+    },
+    "hi": {
+      "title": "सुकन्या समृद्धि योजना (एसएसवाई)",
+      "benefits": "बालिका के लिए एक लघु बचत योजना है जिसकी ब्याज दर सरकार द्वारा अधिसूचित होती है और हर तिमाही में समीक्षा की जाती है। खाता खुलने के 15 वर्ष तक जमा किया जा सकता है और खाता खुलने के 21 वर्ष बाद परिपक्व होता है। जमा राशि पर पुरानी कर व्यवस्था में कर लाभ मिलता है।",
+      "eligibility": "माता-पिता या कानूनी अभिभावक 10 वर्ष से कम आयु की बालिका के नाम पर खाता खोल सकते हैं। एक बालिका के नाम पर एक ही खाता हो सकता है और आमतौर पर एक परिवार में अधिकतम दो खाते खुल सकते हैं, जुड़वाँ या तीन बच्चियों के मामले में छूट है।",
+      "documents": "आवश्यक दस्तावेज़: बालिका का जन्म प्रमाणपत्र, और माता-पिता या अभिभावक का पहचान व पते का प्रमाण, जैसे आधार। खाता खोलने के लिए न्यूनतम जमा ₹250 है।",
+      "apply": "किसी भी डाकघर या अधिकृत बैंक शाखा में खाता खोलने का फॉर्म भरकर दस्तावेज़ों और प्रारंभिक जमा राशि के साथ जमा करें। न्यूनतम वार्षिक जमा ₹250 और अधिकतम ₹1.5 लाख प्रति वित्तीय वर्ष है।"
+    },
+    "te": {
+      "title": "సుకన్య సమృద్ధి యోజన (ఎస్‌ఎస్‌వై)",
+      "benefits": "ఆడపిల్లల కోసం ఉద్దేశించిన చిన్న పొదుపు పథకం. దీని వడ్డీ రేటును ప్రభుత్వం ప్రకటిస్తుంది, ప్రతి త్రైమాసికానికి సమీక్షిస్తుంది. ఖాతా తెరిచిన తేదీ నుండి 15 సంవత్సరాల వరకు డిపాజిట్ చేయవచ్చు, 21 సంవత్సరాల తర్వాత ఖాతా మెచ్యూర్ అవుతుంది. పాత పన్ను విధానంలో డిపాజిట్లకు పన్ను ప్రయోజనాలు ఉంటాయి.",
+      "eligibility": "10 సంవత్సరాల లోపు ఆడపిల్ల పేరిట తల్లిదండ్రులు లేదా చట్టబద్ధ సంరక్షకులు ఖాతా తెరవవచ్చు. ఒక ఆడపిల్లకు ఒక ఖాతా మాత్రమే అనుమతిస్తారు, సాధారణంగా ఒక కుటుంబంలో గరిష్టంగా రెండు ఖాతాలు; కవలలు లేదా ముగ్గురు పిల్లల విషయంలో మినహాయింపు ఉంది.",
+      "documents": "అవసరమైన పత్రాలు: ఆడపిల్ల జనన ధృవీకరణ పత్రం, తల్లిదండ్రులు లేదా సంరక్షకుల గుర్తింపు, చిరునామా రుజువు (ఆధార్ వంటివి). ఖాతా తెరవడానికి కనీస డిపాజిట్ ₹250.",
+      "apply": "ఏదైనా పోస్టాఫీసు లేదా అధీకృత బ్యాంకు శాఖలో ఖాతా తెరిచే ఫారం నింపి, పత్రాలు, ప్రారంభ డిపాజిట్‌తో సమర్పించండి. కనీస వార్షిక డిపాజిట్ ₹250, గరిష్టంగా ఆర్థిక సంవత్సరానికి ₹1.5 లక్షలు."
+    }
+  }
+}

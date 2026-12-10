@@ -1,0 +1,278 @@
+{
+  "results": {
+    "bm25": {
+      "n": 50,
+      "metrics": {
+        "recall@1": 0.7,
+        "recall@3": 0.94,
+        "recall@5": 1.0,
+        "mrr@10": 0.8183333333333332,
+        "scheme@1": 1.0,
+        "latency_p50_ms": 0.021099986042827368,
+        "latency_p95_ms": 0.0403649901272729
+      },
+      "by_bucket": {
+        "en": {
+          "n": 10,
+          "recall@1": 0.6,
+          "recall@3": 0.9
+        },
+        "hi": {
+          "n": 10,
+          "recall@1": 0.9,
+          "recall@3": 1.0
+        },
+        "te": {
+          "n": 10,
+          "recall@1": 0.9,
+          "recall@3": 1.0
+        },
+        "hinglish": {
+          "n": 10,
+          "recall@1": 0.8,
+          "recall@3": 1.0
+        },
+        "tenglish": {
+          "n": 10,
+          "recall@1": 0.3,
+          "recall@3": 0.8
+        }
+      },
+      "failures": [
+        {
+          "query": "What is the maturity period of a Sukanya Samriddhi account?",
+          "bucket": "en",
+          "gold": "sukanya / benefits",
+          "top3": [
+            "sukanya:en:eligibility",
+            "sukanya:en:apply",
+            "sukanya:en:documents"
+          ]
+        },
+        {
+          "query": "ayushman bharat lo entha varaku free vaidyam untundi",
+          "bucket": "tenglish",
+          "gold": "pmjay / benefits",
+          "top3": [
+            "pmjay:en:apply",
+            "pmjay:en:documents",
+            "pmjay:en:eligibility"
+          ]
+        },
+        {
+          "query": "jan dhan account teravadaniki ye patralu kavali",
+          "bucket": "tenglish",
+          "gold": "jan_dhan / documents",
+          "top3": [
+            "jan_dhan:en:apply",
+            "jan_dhan:en:eligibility",
+            "jan_dhan:en:benefits"
+          ]
+        }
+      ]
+    },
+    "char": {
+      "n": 50,
+      "metrics": {
+        "recall@1": 0.64,
+        "recall@3": 0.9,
+        "recall@5": 0.98,
+        "mrr@10": 0.7791666666666666,
+        "scheme@1": 0.98,
+        "latency_p50_ms": 0.07730003562755883,
+        "latency_p95_ms": 0.12538999144453555
+      },
+      "by_bucket": {
+        "en": {
+          "n": 10,
+          "recall@1": 0.6,
+          "recall@3": 1.0
+        },
+        "hi": {
+          "n": 10,
+          "recall@1": 0.9,
+          "recall@3": 0.9
+        },
+        "te": {
+          "n": 10,
+          "recall@1": 0.8,
+          "recall@3": 1.0
+        },
+        "hinglish": {
+          "n": 10,
+          "recall@1": 0.6,
+          "recall@3": 1.0
+        },
+        "tenglish": {
+          "n": 10,
+          "recall@1": 0.3,
+          "recall@3": 0.6
+        }
+      },
+      "failures": [
+        {
+          "query": "जन धन खाता खोलने के लिए क्या कागज़ात लगते हैं?",
+          "bucket": "hi",
+          "gold": "jan_dhan / documents",
+          "top3": [
+            "jan_dhan:hi:apply",
+            "jan_dhan:hi:eligibility",
+            "sukanya:hi:documents"
+          ]
+        },
+        {
+          "query": "ayushman bharat lo entha varaku free vaidyam untundi",
+          "bucket": "tenglish",
+          "gold": "pmjay / benefits",
+          "top3": [
+            "pmjay:en:apply",
+            "pmjay:en:documents",
+            "pmjay:en:eligibility"
+          ]
+        },
+        {
+          "query": "atal pension yojana lo nelaku entha pension vastundi",
+          "bucket": "tenglish",
+          "gold": "apy / benefits",
+          "top3": [
+            "apy:en:eligibility",
+            "apy:en:documents",
+            "apy:en:apply"
+          ]
+        },
+        {
+          "query": "jan dhan account teravadaniki ye patralu kavali",
+          "bucket": "tenglish",
+          "gold": "jan_dhan / documents",
+          "top3": [
+            "jan_dhan:en:apply",
+            "jan_dhan:en:eligibility",
+            "jan_dhan:en:benefits"
+          ]
+        },
+        {
+          "query": "pm kisan arhata evariki untundi",
+          "bucket": "tenglish",
+          "gold": "pm_kisan / eligibility",
+          "top3": [
+            "pm_kisan:en:documents",
+            "pm_kisan:en:apply",
+            "pm_kisan:hi:documents"
+          ]
+        }
+      ]
+    },
+    "hybrid": {
+      "n": 50,
+      "metrics": {
+        "recall@1": 0.66,
+        "recall@3": 0.94,
+        "recall@5": 1.0,
+        "mrr@10": 0.804,
+        "scheme@1": 1.0,
+        "latency_p50_ms": 0.11694995919242501,
+        "latency_p95_ms": 0.17818001215346155
+      },
+      "by_bucket": {
+        "en": {
+          "n": 10,
+          "recall@1": 0.6,
+          "recall@3": 1.0
+        },
+        "hi": {
+          "n": 10,
+          "recall@1": 0.9,
+          "recall@3": 1.0
+        },
+        "te": {
+          "n": 10,
+          "recall@1": 0.8,
+          "recall@3": 1.0
+        },
+        "hinglish": {
+          "n": 10,
+          "recall@1": 0.7,
+          "recall@3": 1.0
+        },
+        "tenglish": {
+          "n": 10,
+          "recall@1": 0.3,
+          "recall@3": 0.7
+        }
+      },
+      "failures": [
+        {
+          "query": "ayushman bharat lo entha varaku free vaidyam untundi",
+          "bucket": "tenglish",
+          "gold": "pmjay / benefits",
+          "top3": [
+            "pmjay:en:apply",
+            "pmjay:en:documents",
+            "pmjay:en:eligibility"
+          ]
+        },
+        {
+          "query": "jan dhan account teravadaniki ye patralu kavali",
+          "bucket": "tenglish",
+          "gold": "jan_dhan / documents",
+          "top3": [
+            "jan_dhan:en:apply",
+            "jan_dhan:en:eligibility",
+            "jan_dhan:en:benefits"
+          ]
+        },
+        {
+          "query": "pm kisan arhata evariki untundi",
+          "bucket": "tenglish",
+          "gold": "pm_kisan / eligibility",
+          "top3": [
+            "pm_kisan:en:documents",
+            "pm_kisan:en:apply",
+            "pm_kisan:hi:documents"
+          ]
+        }
+      ]
+    },
+    "hybrid+expand": {
+      "n": 50,
+      "metrics": {
+        "recall@1": 0.96,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr@10": 0.9766666666666666,
+        "scheme@1": 1.0,
+        "latency_p50_ms": 0.22724998416379094,
+        "latency_p95_ms": 0.34003998443949957
+      },
+      "by_bucket": {
+        "en": {
+          "n": 10,
+          "recall@1": 0.8,
+          "recall@3": 1.0
+        },
+        "hi": {
+          "n": 10,
+          "recall@1": 1.0,
+          "recall@3": 1.0
+        },
+        "te": {
+          "n": 10,
+          "recall@1": 1.0,
+          "recall@3": 1.0
+        },
+        "hinglish": {
+          "n": 10,
+          "recall@1": 1.0,
+          "recall@3": 1.0
+        },
+        "tenglish": {
+          "n": 10,
+          "recall@1": 1.0,
+          "recall@3": 1.0
+        }
+      },
+      "failures": []
+    }
+  },
+  "skipped": {}
+}

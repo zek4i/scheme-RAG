@@ -1,0 +1,28 @@
+{
+  "id": "pmjay",
+  "source_url": "https://pmjay.gov.in/",
+  "aliases": ["Ayushman Bharat", "PM-JAY", "PMJAY", "Ayushman card", "Jan Arogya Yojana", "आयुष्मान भारत", "आयुष्मान कार्ड", "ఆయుష్మాన్ భారత్", "ఆయుష్మాన్ కార్డు"],
+  "languages": {
+    "en": {
+      "title": "Ayushman Bharat PM-JAY (Pradhan Mantri Jan Arogya Yojana)",
+      "benefits": "Health cover of up to ₹5 lakh per family per year for hospitalisation at empanelled public and private hospitals. Treatment is cashless and paperless at the hospital.",
+      "eligibility": "Families are identified using deprivation and occupational criteria from the SECC 2011 database. Senior citizens aged 70 years and above are also covered regardless of income, under the Ayushman Vay Vandana extension.",
+      "documents": "Documents needed: Aadhaar card and a ration card or other document that proves eligibility. The Ayushman card is issued after verification of these documents.",
+      "apply": "Check eligibility on the official PM-JAY portal or by calling the helpline 14555. Visit an Ayushman Mitra at an empanelled hospital or a Common Service Centre to get the Ayushman card made."
+    },
+    "hi": {
+      "title": "आयुष्मान भारत पीएम-जेएवाई (प्रधानमंत्री जन आरोग्य योजना)",
+      "benefits": "सूचीबद्ध सरकारी और निजी अस्पतालों में भर्ती होने पर प्रति परिवार प्रति वर्ष ₹5 लाख तक का स्वास्थ्य कवर मिलता है। अस्पताल में इलाज कैशलेस और पेपरलेस होता है।",
+      "eligibility": "परिवारों की पहचान एसईसीसी 2011 के अभाव और व्यावसायिक मानदंडों से की जाती है। 70 वर्ष और उससे अधिक आयु के वरिष्ठ नागरिक भी आय की परवाह किए बिना आयुष्मान वय वंदना के तहत पात्र हैं।",
+      "documents": "आवश्यक दस्तावेज़: आधार कार्ड और राशन कार्ड या पात्रता साबित करने वाला कोई अन्य दस्तावेज़। इन दस्तावेज़ों के सत्यापन के बाद आयुष्मान कार्ड जारी किया जाता है।",
+      "apply": "आधिकारिक पीएम-जेएवाई पोर्टल पर या हेल्पलाइन 14555 पर कॉल करके पात्रता जाँचें। आयुष्मान कार्ड बनवाने के लिए किसी सूचीबद्ध अस्पताल में आयुष्मान मित्र से या कॉमन सर्विस सेंटर पर संपर्क करें।"
+    },
+    "te": {
+      "title": "ఆయుష్మాన్ భారత్ పీఎం-జేఏవై (ప్రధానమంత్రి జన ఆరోగ్య యోజన)",
+      "benefits": "ఎంపానెల్ అయిన ప్రభుత్వ, ప్రైవేట్ ఆసుపత్రులలో చేరినప్పుడు ప్రతి కుటుంబానికి సంవత్సరానికి ₹5 లక్షల వరకు ఆరోగ్య బీమా లభిస్తుంది. ఆసుపత్రిలో చికిత్స నగదు రహితంగా, కాగితాలు లేకుండా జరుగుతుంది.",
+      "eligibility": "ఎస్‌ఈసీసీ 2011 డేటాబేస్‌లోని పేదరికం, వృత్తి ప్రమాణాల ఆధారంగా కుటుంబాలను గుర్తిస్తారు. 70 సంవత్సరాలు, ఆ పైబడిన వయసు గల వృద్ధులు ఆదాయంతో సంబంధం లేకుండా ఆయుష్మాన్ వయ వందన కింద అర్హులు.",
+      "documents": "అవసరమైన పత్రాలు: ఆధార్ కార్డు, రేషన్ కార్డు లేదా అర్హతను నిరూపించే ఇతర పత్రం. ఈ పత్రాల ధృవీకరణ తర్వాత ఆయుష్మాన్ కార్డు జారీ చేస్తారు.",
+      "apply": "అధికారిక పీఎం-జేఏవై పోర్టల్‌లో లేదా 14555 హెల్ప్‌లైన్‌కు కాల్ చేసి అర్హతను తనిఖీ చేసుకోండి. ఆయుష్మాన్ కార్డు చేయించుకోవడానికి ఎంపానెల్ అయిన ఆసుపత్రిలోని ఆయుష్మాన్ మిత్రను లేదా కామన్ సర్వీస్ సెంటర్‌ను సంప్రదించండి."
+    }
+  }
+}

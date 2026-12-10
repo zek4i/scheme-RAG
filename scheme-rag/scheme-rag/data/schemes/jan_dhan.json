@@ -1,0 +1,28 @@
+{
+  "id": "jan_dhan",
+  "source_url": "https://pmjdy.gov.in/",
+  "aliases": ["Jan Dhan", "PMJDY", "Jan Dhan Yojana", "jan dhan account", "जन धन", "जनधन", "జన్ ధన్", "జన్‌ధన్"],
+  "languages": {
+    "en": {
+      "title": "Pradhan Mantri Jan Dhan Yojana (PMJDY)",
+      "benefits": "A basic savings bank account with no minimum balance requirement. Account holders get a RuPay debit card with built-in accident insurance cover, and an overdraft facility of up to ₹10,000 for eligible accounts.",
+      "eligibility": "Any Indian citizen aged 10 years or above who does not already have a bank account can open one. Children aged 10 and above can open and operate an account themselves.",
+      "documents": "Documents needed: Aadhaar or any other officially valid document for identity and address. People without such documents can open a small account with a self-attested photograph and signature.",
+      "apply": "Visit any bank branch or a Bank Mitra (business correspondent) outlet, fill the account opening form and submit the documents. Opening the account is free."
+    },
+    "hi": {
+      "title": "प्रधानमंत्री जन धन योजना (पीएमजेडीवाई)",
+      "benefits": "यह एक बुनियादी बचत बैंक खाता है जिसमें न्यूनतम शेष राशि रखने की ज़रूरत नहीं होती। खाताधारकों को दुर्घटना बीमा कवर वाला रुपे डेबिट कार्ड मिलता है और पात्र खातों पर ₹10,000 तक की ओवरड्राफ्ट सुविधा मिलती है।",
+      "eligibility": "10 वर्ष या उससे अधिक आयु का कोई भी भारतीय नागरिक, जिसका पहले से बैंक खाता नहीं है, खाता खोल सकता है। 10 वर्ष और उससे अधिक आयु के बच्चे खुद खाता खोल और चला सकते हैं।",
+      "documents": "आवश्यक दस्तावेज़: पहचान और पते के लिए आधार या कोई अन्य मान्य सरकारी दस्तावेज़। ऐसे दस्तावेज़ न होने पर स्वयं सत्यापित फोटो और हस्ताक्षर के साथ छोटा खाता खोला जा सकता है।",
+      "apply": "किसी भी बैंक शाखा या बैंक मित्र केंद्र पर जाकर खाता खोलने का फॉर्म भरें और दस्तावेज़ जमा करें। खाता खोलना निःशुल्क है।"
+    },
+    "te": {
+      "title": "ప్రధానమంత్రి జన్ ధన్ యోజన (పీఎంజేడీవై)",
+      "benefits": "కనీస నిల్వ అవసరం లేని ప్రాథమిక పొదుపు బ్యాంకు ఖాతా. ఖాతాదారులకు ప్రమాద బీమా కవర్‌తో కూడిన రూపే డెబిట్ కార్డు లభిస్తుంది, అర్హత గల ఖాతాలకు ₹10,000 వరకు ఓవర్‌డ్రాఫ్ట్ సౌకర్యం ఉంటుంది.",
+      "eligibility": "ఇప్పటికే బ్యాంకు ఖాతా లేని 10 సంవత్సరాలు, ఆ పైబడిన వయసు గల ఏ భారతీయ పౌరుడైనా ఖాతా తెరవవచ్చు. 10 సంవత్సరాలు దాటిన పిల్లలు స్వయంగా ఖాతా తెరిచి నిర్వహించుకోవచ్చు.",
+      "documents": "అవసరమైన పత్రాలు: గుర్తింపు, చిరునామా కోసం ఆధార్ లేదా ఇతర ప్రభుత్వ గుర్తింపు పత్రం. అలాంటి పత్రాలు లేనివారు స్వయంగా ధృవీకరించిన ఫోటో, సంతకంతో చిన్న ఖాతా తెరవవచ్చు.",
+      "apply": "ఏదైనా బ్యాంకు శాఖ లేదా బ్యాంక్ మిత్ర కేంద్రానికి వెళ్లి ఖాతా తెరిచే ఫారం నింపి, పత్రాలు సమర్పించండి. ఖాతా తెరవడం ఉచితం."
+    }
+  }
+}

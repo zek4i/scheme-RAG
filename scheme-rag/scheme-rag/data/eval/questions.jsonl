@@ -1,0 +1,50 @@
+{"q": "What documents are needed for PM-KISAN?", "scheme": "pm_kisan", "section": "documents", "bucket": "en"}
+{"q": "How much money do farmers get under PM Kisan each year?", "scheme": "pm_kisan", "section": "benefits", "bucket": "en"}
+{"q": "Who is eligible for Ayushman Bharat?", "scheme": "pmjay", "section": "eligibility", "bucket": "en"}
+{"q": "How do I get an Ayushman card?", "scheme": "pmjay", "section": "apply", "bucket": "en"}
+{"q": "Can I get a free LPG connection under Ujjwala if my family already has one?", "scheme": "pm_ujjwala", "section": "eligibility", "bucket": "en"}
+{"q": "What is the maturity period of a Sukanya Samriddhi account?", "scheme": "sukanya", "section": "benefits", "bucket": "en"}
+{"q": "What is the age limit to join Atal Pension Yojana?", "scheme": "apy", "section": "eligibility", "bucket": "en"}
+{"q": "Do I need a minimum balance in a Jan Dhan account?", "scheme": "jan_dhan", "section": "benefits", "bucket": "en"}
+{"q": "How much premium does PMSBY charge and what does it cover?", "scheme": "pmsby", "section": "benefits", "bucket": "en"}
+{"q": "How can I apply for a Mudra loan?", "scheme": "mudra", "section": "apply", "bucket": "en"}
+{"q": "पीएम किसान के लिए कौन से दस्तावेज़ चाहिए?", "scheme": "pm_kisan", "section": "documents", "bucket": "hi"}
+{"q": "आयुष्मान भारत में कितने रुपये तक का इलाज मुफ़्त है?", "scheme": "pmjay", "section": "benefits", "bucket": "hi"}
+{"q": "उज्ज्वला योजना के लिए आवेदन कैसे करें?", "scheme": "pm_ujjwala", "section": "apply", "bucket": "hi"}
+{"q": "सुकन्या समृद्धि खाता कौन खोल सकता है?", "scheme": "sukanya", "section": "eligibility", "bucket": "hi"}
+{"q": "अटल पेंशन योजना में कितनी पेंशन मिलती है?", "scheme": "apy", "section": "benefits", "bucket": "hi"}
+{"q": "जन धन खाता खोलने के लिए क्या कागज़ात लगते हैं?", "scheme": "jan_dhan", "section": "documents", "bucket": "hi"}
+{"q": "सुरक्षा बीमा योजना में कौन शामिल हो सकता है?", "scheme": "pmsby", "section": "eligibility", "bucket": "hi"}
+{"q": "मुद्रा लोन में शिशु, किशोर और तरुण क्या हैं?", "scheme": "mudra", "section": "benefits", "bucket": "hi"}
+{"q": "पीएम किसान की किस्त किसके खाते में आती है?", "scheme": "pm_kisan", "section": "benefits", "bucket": "hi"}
+{"q": "आयुष्मान कार्ड के लिए कौन से कागज चाहिए?", "scheme": "pmjay", "section": "documents", "bucket": "hi"}
+{"q": "పీఎం కిసాన్ కోసం ఏ పత్రాలు కావాలి?", "scheme": "pm_kisan", "section": "documents", "bucket": "te"}
+{"q": "ఆయుష్మాన్ భారత్ కింద ఎంత వరకు ఉచిత వైద్యం లభిస్తుంది?", "scheme": "pmjay", "section": "benefits", "bucket": "te"}
+{"q": "ఉజ్వల యోజనకు ఎలా దరఖాస్తు చేయాలి?", "scheme": "pm_ujjwala", "section": "apply", "bucket": "te"}
+{"q": "సుకన్య సమృద్ధి ఖాతా ఎవరు తెరవవచ్చు?", "scheme": "sukanya", "section": "eligibility", "bucket": "te"}
+{"q": "అటల్ పెన్షన్ యోజనలో నెలకు ఎంత పింఛను వస్తుంది?", "scheme": "apy", "section": "benefits", "bucket": "te"}
+{"q": "జన్ ధన్ ఖాతా తెరవడానికి ఏ పత్రాలు అవసరం?", "scheme": "jan_dhan", "section": "documents", "bucket": "te"}
+{"q": "సురక్ష బీమా యోజనలో ఎవరు చేరవచ్చు?", "scheme": "pmsby", "section": "eligibility", "bucket": "te"}
+{"q": "ముద్ర రుణం కోసం ఎక్కడ దరఖాస్తు చేయాలి?", "scheme": "mudra", "section": "apply", "bucket": "te"}
+{"q": "పీఎం కిసాన్ అర్హత ఎవరికి ఉంటుంది?", "scheme": "pm_kisan", "section": "eligibility", "bucket": "te"}
+{"q": "ఆయుష్మాన్ కార్డు ఎలా చేయించుకోవాలి?", "scheme": "pmjay", "section": "apply", "bucket": "te"}
+{"q": "pm kisaan ke liye kya documents chahiye", "scheme": "pm_kisan", "section": "documents", "bucket": "hinglish"}
+{"q": "ayushman bharat me kitne lakh ka cover milta hai", "scheme": "pmjay", "section": "benefits", "bucket": "hinglish"}
+{"q": "ujjwala yojana me apply kaise kare", "scheme": "pm_ujjwala", "section": "apply", "bucket": "hinglish"}
+{"q": "sukanya samriddhi account kaun khol sakta hai", "scheme": "sukanya", "section": "eligibility", "bucket": "hinglish"}
+{"q": "atal pension yojana me kitni age tak join kar sakte hain", "scheme": "apy", "section": "eligibility", "bucket": "hinglish"}
+{"q": "jan dhan account me minimum balance lagta hai kya", "scheme": "jan_dhan", "section": "benefits", "bucket": "hinglish"}
+{"q": "pmsby ka premium kitna hai", "scheme": "pmsby", "section": "benefits", "bucket": "hinglish"}
+{"q": "mudra loan ke liye kaunse kagaz lagenge", "scheme": "mudra", "section": "documents", "bucket": "hinglish"}
+{"q": "pm kisan me kaun eligible hai", "scheme": "pm_kisan", "section": "eligibility", "bucket": "hinglish"}
+{"q": "ayushman card kaise banwaye", "scheme": "pmjay", "section": "apply", "bucket": "hinglish"}
+{"q": "pm kisan ki ye patralu kavali", "scheme": "pm_kisan", "section": "documents", "bucket": "tenglish"}
+{"q": "ayushman bharat lo entha varaku free vaidyam untundi", "scheme": "pmjay", "section": "benefits", "bucket": "tenglish"}
+{"q": "ujjwala yojana ki ela darakhastu cheyali", "scheme": "pm_ujjwala", "section": "apply", "bucket": "tenglish"}
+{"q": "sukanya samriddhi account evaru teravachu", "scheme": "sukanya", "section": "eligibility", "bucket": "tenglish"}
+{"q": "atal pension yojana lo nelaku entha pension vastundi", "scheme": "apy", "section": "benefits", "bucket": "tenglish"}
+{"q": "jan dhan account teravadaniki ye patralu kavali", "scheme": "jan_dhan", "section": "documents", "bucket": "tenglish"}
+{"q": "suraksha bima yojana lo evaru cheravachu", "scheme": "pmsby", "section": "eligibility", "bucket": "tenglish"}
+{"q": "mudra loan ela apply cheyali", "scheme": "mudra", "section": "apply", "bucket": "tenglish"}
+{"q": "pm kisan arhata evariki untundi", "scheme": "pm_kisan", "section": "eligibility", "bucket": "tenglish"}
+{"q": "ayushman card ela teeskovali", "scheme": "pmjay", "section": "apply", "bucket": "tenglish"}

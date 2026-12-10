@@ -1,0 +1,20 @@
+{"q": "Is there any income tax restriction for joining Atal Pension?", "scheme": "apy", "section": "eligibility", "bucket": "en"}
+{"q": "Where do I submit the form to get a gas connection under Ujjwala?", "scheme": "pm_ujjwala", "section": "apply", "bucket": "en"}
+{"q": "Is the Jan Dhan overdraft limit 10,000 rupees?", "scheme": "jan_dhan", "section": "benefits", "bucket": "en"}
+{"q": "What happens to the pension after the APY subscriber dies?", "scheme": "apy", "section": "benefits", "bucket": "en"}
+{"q": "What should I bring to the bank for a Mudra loan, like ID and a business plan?", "scheme": "mudra", "section": "documents", "bucket": "en"}
+{"q": "Can a senior citizen above 70 get Ayushman cover irrespective of income?", "scheme": "pmjay", "section": "eligibility", "bucket": "en"}
+{"q": "जन धन खाते में ओवरड्राफ्ट की सुविधा मिलती है क्या", "scheme": "jan_dhan", "section": "benefits", "bucket": "hi"}
+{"q": "क्या आयकर देने वाले लोग अटल पेंशन में जुड़ सकते हैं?", "scheme": "apy", "section": "eligibility", "bucket": "hi"}
+{"q": "किसान सम्मान निधि का पैसा कितनी किस्तों में मिलता है?", "scheme": "pm_kisan", "section": "benefits", "bucket": "hi"}
+{"q": "मुद्रा लोन लेने के लिए बैंक में कहाँ जाना होगा?", "scheme": "mudra", "section": "apply", "bucket": "hi"}
+{"q": "పీఎం కిసాన్ డబ్బులు ఎన్ని విడతల్లో వస్తాయి?", "scheme": "pm_kisan", "section": "benefits", "bucket": "te"}
+{"q": "సుకన్య సమృద్ధిలో ఏడాదికి గరిష్టంగా ఎంత జమ చేయవచ్చు?", "scheme": "sukanya", "section": "apply", "bucket": "te"}
+{"q": "ఆయుష్మాన్ భారత్ హెల్ప్‌లైన్ నంబర్ ఏమిటి?", "scheme": "pmjay", "section": "apply", "bucket": "te"}
+{"q": "ujjwala ke liye gas connection kahan se milega", "scheme": "pm_ujjwala", "section": "apply", "bucket": "hinglish"}
+{"q": "suraksha bima me accident ho jaye to kitna paisa milta hai", "scheme": "pmsby", "section": "benefits", "bucket": "hinglish"}
+{"q": "ayushman me 70 saal ke upar wale log aate hain kya", "scheme": "pmjay", "section": "eligibility", "bucket": "hinglish"}
+{"q": "mudra loan ki ID proof aur business plan lagta hai kya", "scheme": "mudra", "section": "documents", "bucket": "hinglish"}
+{"q": "atal pension lo income tax kattevallu cheravacha", "scheme": "apy", "section": "eligibility", "bucket": "tenglish"}
+{"q": "mudra loan ki emi papers kavali", "scheme": "mudra", "section": "documents", "bucket": "tenglish"}
+{"q": "sukanya account lo eppudu varaku dabbulu veyyali", "scheme": "sukanya", "section": "benefits", "bucket": "tenglish"}

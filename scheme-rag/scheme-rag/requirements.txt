@@ -1,0 +1,9 @@
+# App layer: API + demo UI. (Dense retrieval / reranking: see requirements-ml.txt)
+numpy>=1.26
+pydantic>=2.0
+fastapi>=0.110
+uvicorn>=0.29
+gradio>=4.0
+
+# Optional, only for SCHEMERAG_GENERATOR=llm with SCHEMERAG_PROVIDER=anthropic:
+# anthropic>=0.40

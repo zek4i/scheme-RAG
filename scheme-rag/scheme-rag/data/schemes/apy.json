@@ -1,0 +1,28 @@
+{
+  "id": "apy",
+  "source_url": "https://www.npscra.nsdl.co.in/scheme-details.php",
+  "aliases": ["Atal Pension Yojana", "APY", "atal pension", "अटल पेंशन", "అటల్ పెన్షన్"],
+  "languages": {
+    "en": {
+      "title": "Atal Pension Yojana (APY)",
+      "benefits": "A pension scheme mainly for unorganised sector workers that gives a guaranteed monthly pension of ₹1,000 to ₹5,000 from age 60, depending on the contribution chosen and the age of joining. After the subscriber, the spouse receives the same pension, and later the nominee gets the accumulated corpus.",
+      "eligibility": "Any Indian citizen aged 18 to 40 with a savings bank or post office account can join. Income tax payers are not eligible to join.",
+      "documents": "Documents needed: Aadhaar, an active savings bank or post office account, and a mobile number. Nominee details are also required.",
+      "apply": "Enrol at the bank or post office branch where you have your savings account, or through net banking or mobile banking if your bank offers it. The contribution is auto-debited from the account every month."
+    },
+    "hi": {
+      "title": "अटल पेंशन योजना (एपीवाई)",
+      "benefits": "यह मुख्य रूप से असंगठित क्षेत्र के कामगारों के लिए पेंशन योजना है, जिसमें चुने गए अंशदान और जुड़ने की उम्र के आधार पर 60 वर्ष की आयु से ₹1,000 से ₹5,000 तक की निश्चित मासिक पेंशन मिलती है। अंशधारक के बाद पति या पत्नी को वही पेंशन मिलती है और बाद में नामित व्यक्ति को जमा कोष मिलता है।",
+      "eligibility": "18 से 40 वर्ष की आयु का कोई भी भारतीय नागरिक, जिसका बचत बैंक या डाकघर खाता हो, इसमें शामिल हो सकता है। आयकर दाता इसमें शामिल होने के पात्र नहीं हैं।",
+      "documents": "आवश्यक दस्तावेज़: आधार, चालू बचत बैंक या डाकघर खाता और मोबाइल नंबर। नामांकित व्यक्ति का विवरण भी चाहिए।",
+      "apply": "जिस बैंक या डाकघर शाखा में आपका बचत खाता है वहाँ नामांकन करें, या बैंक सुविधा दे तो नेट बैंकिंग अथवा मोबाइल बैंकिंग से करें। अंशदान हर महीने खाते से अपने आप कट जाता है।"
+    },
+    "te": {
+      "title": "అటల్ పెన్షన్ యోజన (ఏపీవై)",
+      "benefits": "ప్రధానంగా అసంఘటిత రంగ కార్మికుల కోసం ఉద్దేశించిన పింఛను పథకం. ఎంచుకున్న చందా, చేరిన వయసు ఆధారంగా 60 సంవత్సరాల నుండి నెలకు ₹1,000 నుండి ₹5,000 వరకు హామీతో కూడిన పింఛను లభిస్తుంది. చందాదారు తర్వాత భార్య లేదా భర్తకు అదే పింఛను వస్తుంది, ఆ తర్వాత నామినీకి జమ అయిన నిధి లభిస్తుంది.",
+      "eligibility": "పొదుపు బ్యాంకు లేదా పోస్టాఫీసు ఖాతా ఉన్న 18 నుండి 40 సంవత్సరాల వయసు గల ఏ భారతీయ పౌరుడైనా చేరవచ్చు. ఆదాయపు పన్ను చెల్లింపుదారులు ఇందులో చేరడానికి అర్హులు కారు.",
+      "documents": "అవసరమైన పత్రాలు: ఆధార్, పనిచేస్తున్న పొదుపు బ్యాంకు లేదా పోస్టాఫీసు ఖాతా, మొబైల్ నంబర్. నామినీ వివరాలు కూడా అవసరం.",
+      "apply": "మీకు పొదుపు ఖాతా ఉన్న బ్యాంకు లేదా పోస్టాఫీసు శాఖలో నమోదు చేసుకోండి, లేదా మీ బ్యాంకు సౌకర్యం ఇస్తే నెట్ బ్యాంకింగ్ లేదా మొబైల్ బ్యాంకింగ్ ద్వారా చేరండి. చందా ప్రతి నెలా ఖాతా నుండి ఆటోమేటిక్‌గా డెబిట్ అవుతుంది."
+    }
+  }
+}
